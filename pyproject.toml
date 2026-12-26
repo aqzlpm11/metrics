@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "speech-prosody-metrics"
+version = "0.1.0"
+description = "Same-text speech comparison metrics"
+requires-python = ">=3.10"
+dependencies = [
+  "numpy>=1.24,<3", "scipy>=1.10,<2", "soundfile>=0.12,<1",
+  "librosa>=0.11,<0.12", "pyworld==0.3.5", "pysptk==1.0.1",
+  "setuptools>=68,<81",
+]
+
+[project.scripts]
+speech-metrics = "speech_metrics.__main__:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
